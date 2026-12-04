@@ -57,3 +57,19 @@ Skriv till Claude ungefär:
 **Mobildata:** ungefär samma som för boxen ovan; Stripes webbsida tar lite.
 
 **Om hon vill slippa allt tekniskt:** färdiga tjänster som Squarespace, Wix eller Shopify har inbyggd betalning (ofta via Stripe) men kostar månadsavgift.
+
+## Kostnader (Annas tidigare sammanfattning till henne, sparad 2026-12-04)
+
+Att testbygga är gratis men tar lite tid; ju tydligare bild av hur det ska se ut, desto fortare. Bäst: hitta en sida du gillar och be Claude kopiera *strukturen*, och lägg sedan in din egen text och bild.
+
+**E-post**
+- Vanlig gratis Gmail som avsändare: 0 kr.
+- Egen adress (`kontakt@hennesnamn.se`) som bara tar emot och vidarebefordrar till vanliga mejlen: gratis, men kräver egen webbadress (ca 100–200 kr/år).
+- Riktig brevlåda där hon också kan skicka från egna adressen: ca 60–80 kr/månad (Google Workspace eller Microsoft 365). Kolla aktuellt pris.
+
+**Stripe**
+- Ingen startavgift, ingen månadsavgift.
+- Avgift bara när någon betalat: en liten procent plus några kronor (Stripes prislista för Sverige).
+- Ingen försäljning = 0 kr.
+- Vid återbetalning brukar Stripe inte ge tillbaka sin avgift.
+- Stripe kan själv mejla kvitto till kunden, så ingen egen e-posttjänst behövs för kvitton.
