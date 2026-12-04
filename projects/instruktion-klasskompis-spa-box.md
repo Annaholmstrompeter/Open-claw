@@ -35,3 +35,25 @@ Dela internet från mobilen (surfzon/hotspot). Ungefärliga siffror (uppskattnin
 | Lägga ut boxen på nätet | lika mycket som boxens filer, oftast under 0,1 GB per gång |
 
 **Räkna med ungefär 1–2 GB första veckan.** Tips: ladda ner Claude-appen och Python där det finns wifi (bibliotek, café, skolan) så går det mesta av datan inte från mobilen. Datorn kan också ladda ner uppdateringar i bakgrunden (t.ex. Windows Update) som äter mycket surf: ställ in anslutningen som *anslutning med datapriser* i Windows.
+
+## Om du vill ha en vanlig hemsida i stället (med Stripe-betalning)
+
+*Tillagt 2026-12-04.* En hemsida görs på samma sätt som boxen: samma Claude-app, samma mapp, och Claude bygger sidorna. Skillnaden är att en hemsida ska hittas på Google (boxen är dold och nås bara via QR), behöver flera sidor (om oss, tjänster, kontakt) och en egen domän (t.ex. `dittforetag.se`, ca 100–200 kr/år). Boxens installera-som-app-del behövs inte.
+
+Skriv till Claude ungefär:
+> *"Bygg en enkel, snygg hemsida för mitt företag [namn] i den här mappen: startsida, tjänster, om mig, kontakt. Använd mina bilder. Den ska kunna läggas ut gratis (GitHub Pages eller Cloudflare Pages) och ha betalknappar via Stripe Payment Links."*
+
+**Stripe, det enklaste sättet: Payment Links (betalningslänkar).**
+1. Du skapar ett konto på stripe.com **själv** (företagsuppgifter, bankkonto och legitimation; ge aldrig dessa till Claude).
+2. I Stripe: *Produkter* → lägg in det du säljer med pris → *Skapa betalningslänk*. Du får en länk (`https://buy.stripe.com/...`).
+3. Ge **länken** (inget annat) till Claude och be den sätta den bakom en *Köp*/*Boka*-knapp.
+4. Kunden betalar på Stripes egen säkra sida; pengarna kommer till ditt bankkonto. Ingen server och ingen kod för betalningen behövs, och sidan kan vara gratis att ha uppe.
+5. Testa först med Stripes *testläge* (testkort 4242 4242 4242 4242) innan du slår på riktiga betalningar.
+
+**Hemliga nycklar:** Stripe har "secret keys" (börjar med `sk_`). Med Payment Links behövs de inte alls. Klistra aldrig in en sådan i chatten eller på sidan.
+
+**Kostnad:** Stripe tar en avgift per betalning (se stripe.com/se/pricing), ingen månadsavgift. Hemsida på GitHub/Cloudflare Pages: gratis. Domän: egen kostnad.
+
+**Mobildata:** ungefär samma som för boxen ovan; Stripes webbsida tar lite.
+
+**Om hon vill slippa allt tekniskt:** färdiga tjänster som Squarespace, Wix eller Shopify har inbyggd betalning (ofta via Stripe) men kostar månadsavgift.
