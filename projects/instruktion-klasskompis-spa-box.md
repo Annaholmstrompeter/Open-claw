@@ -2,6 +2,8 @@
 
 *Skriven 2026-12-04 åt Annas klasskompis. Anna har byggt en "digital box" åt sina spa-kunder: en QR-kod som öppnar en egen liten app med företagets bild, ljud/ritualer, bokning och shop. Här är vad du behöver för att din Claude ska kunna bygga samma sak åt ditt företag.*
 
+> **HUVUDINSTRUKTIONEN är Google-dokumentet "Startpaket: gratis hemsida och digitala boxar med Claude och Stripe"** (Annas Drive, https://docs.google.com/document/d/1rQH9qXVG2STphpUB3NniShZtZgO2xGjXfV7wC7rl22M/edit). Det är den Anna gav sin klasskompis (Cloudflare Pages, Stripe Payment Links, mappen "Min hemsida" på skrivbordet, Del 2 att klistra in). Den här filen (skriven 2026-12-04 utan att känna till dokumentet) är bara ett komplement: avsnittet om **mobildata utan wifi** och kostnadssammanfattningen. Där filen nedan säger GitHub Pages eller Python gäller Startpaketet (Cloudflare, Node.js, inget GitHub).
+
 ## Det du behöver
 
 1. **En dator** (Windows eller Mac).
@@ -28,7 +30,7 @@ Dela internet från mobilen (surfzon/hotspot). Ungefärliga siffror (uppskattnin
 | Vad | Ungefär |
 |---|---|
 | Claude-appen (en gång) | 0,2–0,5 GB |
-| Python och Git (en gång) | ca 0,1–0,2 GB |
+| Git (Windows), Node.js och Cloudflares verktyg wrangler (en gång) | ca 0,1–0,3 GB |
 | Mallen/boxens filer | under 0,1 GB (mer om du har många ljudfiler) |
 | **Första uppsättningen totalt** | **ca 0,5–1 GB** |
 | En arbetsdag med Claude (mest text) | ca 0,05–0,3 GB |
