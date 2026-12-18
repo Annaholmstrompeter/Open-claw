@@ -76,3 +76,9 @@ Annas vägar dit: v43 (foto) → v44 (mörk fastnålad, "wow men för mörkt") �
 - Blocket heter `blocks/bme-audio.liquid` ("Music player" i temaredigeraren). I inställningarna finns länk till mp3, knapptext, krediteringsrad och upprepning. Stil och skript ligger inline, eftersom `{% stylesheet %}` inte syntes i förhandsvisningen.
 - Låten kommer från Epidemic Sound (Annas konto) och ligger i Shopify → Innehåll → Filer: `ES_The_Birds_World_-_Elm_Lake.mp3`. Anna ska kontrollera att abonnemanget täcker en företagswebbplats.
 - Uppladdningsknappen (`upload_file`) syns inte i telefonappen: be Anna ladda upp via admin → Innehåll → Filer.
+
+## Riktiga temat och rösten på The Ritual (2026-12-18)
+
+- **Live-temat är nu "BME – Live C (startsida 13 dec)"**, id `gid://shopify/OnlineStoreTheme/204560236918` (roll MAIN). Utkast-temat ovan (`199116816758`) är gammalt; ändringar där syns inte på bodymindearth.se. Kontrollera alltid vilket tema som är MAIN innan du ändrar.
+- Musiken på sidorna styrs av `snippets/bme-musik-folj.liquid` i live-temat (Our World: The Bird's World; The Ritual: Waterfall).
+- **Rösten på The Ritual är borttagen** på Annas begäran 18 dec (publicerat). Bara musiken spelar. Röstfilen `bme18-ritual-rost.mp3` ligger kvar i Filer; tillbaka genom att lägga `,s:{{ ritual_voice | json }}` efter `v:.9` i T.
