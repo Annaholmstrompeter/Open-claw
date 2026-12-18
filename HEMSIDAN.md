@@ -69,3 +69,10 @@ Annas vägar dit: v43 (foto) → v44 (mörk fastnålad, "wow men för mörkt") �
 - Stora filer (t.ex. `templates/index.json`) skrivs via `themeFilesUpsert` med `body.type: URL` och den utdelade staged-adressen (asynkront jobb; Shopify minifierar JSON).
 - Headless Chromium saknar H.264: i tester ersätts filmerna med VP9-kopior (`lab/make-test-media.sh`, `lab/live.mjs`).
 - Mät alltid i den **riktiga förhandsvisningen** och i flera skärmstorlekar; Shopifys fasta utkastrad (ca 68 px längst ner) täcker knappar i förhandsvisningen men finns inte live.
+
+## Musik på Our World (2026-12-18)
+
+- Sidan **Our World** (`templates/page.our-world.json`, utkast-temat) har en musikspelare under rubriken: knappen "Listen while you read" med raden "The Bird's World · Elm Lake". Ingen autostart, toningen går mjukt in och ut och låten upprepas.
+- Blocket heter `blocks/bme-audio.liquid` ("Music player" i temaredigeraren). I inställningarna finns länk till mp3, knapptext, krediteringsrad och upprepning. Stil och skript ligger inline, eftersom `{% stylesheet %}` inte syntes i förhandsvisningen.
+- Låten kommer från Epidemic Sound (Annas konto) och ligger i Shopify → Innehåll → Filer: `ES_The_Birds_World_-_Elm_Lake.mp3`. Anna ska kontrollera att abonnemanget täcker en företagswebbplats.
+- Uppladdningsknappen (`upload_file`) syns inte i telefonappen: be Anna ladda upp via admin → Innehåll → Filer.
